@@ -1,0 +1,97 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "email": "admin@finance.com",
+      "password": "123"
+    },
+    {
+      "id": "1766558273205",
+      "username": "Ashwini",
+      "email": "ashu@1234"
+    },
+    {
+      "id": "1766559154026",
+      "username": "ashu0410",
+      "email": "ashu@123"
+    },
+    {
+      "id": "1766832882717",
+      "username": "Ashwinipatil",
+      "email": "ap@test.com"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "2",
+      "amount": 12005,
+      "date": "2025-12-22",
+      "description": "Rent Payment",
+      "category": "Expense"
+    },
+    {
+      "id": "4026",
+      "amount": 25000,
+      "date": "2025-12-24",
+      "description": "Stock Market Data Fetching App",
+      "category": "Expense"
+    },
+    {
+      "id": "d6e7",
+      "amount": 23000,
+      "date": "2025-12-24",
+      "description": "Stock Market Data Fetching App",
+      "category": "Income"
+    },
+    {
+      "id": "d044",
+      "date": "2025-12-24",
+      "category": "Income",
+      "amount": 30005,
+      "description": "rent"
+    },
+    {
+      "id": "d3b1",
+      "date": "2025-12-22",
+      "category": "Income",
+      "amount": 0,
+      "description": ""
+    },
+    {
+      "id": "4da5",
+      "date": "2025-12-24",
+      "category": "Income",
+      "amount": 200000,
+      "description": ""
+    },
+    {
+      "id": "7b00",
+      "date": "2025-12-27",
+      "category": "Income",
+      "amount": 30000,
+      "description": "test"
+    },
+    {
+      "id": "9b1c",
+      "date": "2025-12-27",
+      "category": "Income",
+      "amount": 50.01,
+      "description": "test1"
+    },
+    {
+      "id": "83b1",
+      "date": "2025-12-27",
+      "category": "Expense",
+      "amount": 500,
+      "description": ""
+    },
+    {
+      "id": "0ec4",
+      "date": "2025-12-27",
+      "category": "Income",
+      "amount": 1,
+      "description": ""
+    }
+  ]
+}
